@@ -236,6 +236,7 @@ $pointer-offset: 0.3125rem;
       background: $pagination-bg;
       max-height: calc(var(--vh)*100);
       z-index: 100;
+      touch-action: pan-y;
     }
 
     .top {
@@ -245,6 +246,7 @@ $pointer-offset: 0.3125rem;
         width: 100%;
         background: $pagination-bg;
         z-index: 100;
+        touch-action: pan-y;
     }
 
     .left {
@@ -255,6 +257,7 @@ $pointer-offset: 0.3125rem;
         background: $pagination-bg;
         max-height: calc(var(--vh)*100);
         z-index: 100;
+        touch-action: pan-y;
     }
 
     .bottom {
@@ -264,5 +267,6 @@ $pointer-offset: 0.3125rem;
         width: 100%;
         background: $pagination-bg;
         z-index: 100;
+        touch-action: pan-y;
     }
   }
